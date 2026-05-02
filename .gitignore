@@ -9,6 +9,10 @@
 !/README.md
 !/repos.tsv
 !/update.sh
+!/tools
+!/tools/**
+!/docs
+!/docs/**
 
 # Sempre ignorar (recursivo)
 .DS_Store
